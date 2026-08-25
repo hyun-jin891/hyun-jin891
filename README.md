@@ -9,8 +9,6 @@
 * [Prometheus](https://prometheus-ai.net/) AI Club President (2025.08.23~2026.02.07)
 * Yonsei Systems Biology & Bioinformatics Laboratory([SBBL](https://www.sbblaboratory.com/)) B.S./M.S./PH.D. Integrated Course (2024.12.30~)
 
-[Resume](https://hyun-jin891.github.io/Resume/)
-
 
 ## 🧬Field of interest
 
@@ -51,5 +49,11 @@ Field of Interest
   
   
 </div>
+
+
+## Portpolio
+* [Resume](https://hyun-jin891.github.io/Resume/)
+
+
 
 
