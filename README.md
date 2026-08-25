@@ -53,6 +53,7 @@ Field of Interest
 
 ## Portpolio
 * [Resume](https://hyun-jin891.github.io/Resume/)
+* [Blog](https://hyun-jin891.github.io/obsidian_notes/)
 
 
 
