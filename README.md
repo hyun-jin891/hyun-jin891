@@ -1,6 +1,6 @@
-**👋 My name is HYUNJIN CHO. Nice to meet you! 👋**
+**My name is HYUNJIN CHO. Nice to meet you!**
 
-## 😊Bio
+## Bio
 
 * B.S. Yonsei University System Biology (2021~2026.08.28)
 * B.S. Yonsei University Computer Science Double Major (2022~2026.08.28)
